@@ -13,6 +13,10 @@ labs/**/data/*
 # Вхідні дані, без яких лабораторну не відтворити
 !labs/lab02/data/data_v05/
 !labs/lab03/data/seed.json
+!labs/lab04/data/nvd_sample.json
+
+# Кеш pytest
+.pytest_cache/
 
 # Звіти та кеш Ruff
 .ruff_cache/

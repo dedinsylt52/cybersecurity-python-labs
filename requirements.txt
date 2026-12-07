@@ -4,3 +4,6 @@ uvicorn==0.54.0
 pydantic==2.14.1
 # Лише для check_api.py (fastapi.testclient)
 httpx==0.28.1
+# ЛР №4: клієнт NVD API і тести
+requests==2.34.2
+pytest==9.2.0
