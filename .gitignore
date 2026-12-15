@@ -14,6 +14,7 @@ labs/**/data/*
 !labs/lab02/data/data_v05/
 !labs/lab03/data/seed.json
 !labs/lab04/data/nvd_sample.json
+!labs/lab05/data/variant_05/
 
 # Кеш pytest
 .pytest_cache/
